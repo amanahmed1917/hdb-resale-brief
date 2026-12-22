@@ -1,0 +1,2590 @@
+{
+  "first_month": {
+    "value": "2017-01",
+    "unit": "month",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:137"
+  },
+  "latest_month": {
+    "value": "2026-12",
+    "unit": "month (incomplete, not used)",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:138"
+  },
+  "sales_total_file": {
+    "value": 247382,
+    "unit": "sales in the file",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:139"
+  },
+  "example_budget": {
+    "value": 600000,
+    "unit": "S$ (illustrative)",
+    "source": "analysis.py",
+    "code": "analysis.py:140"
+  },
+  "example_age": {
+    "value": 30,
+    "unit": "years old (illustrative)",
+    "source": "analysis.py",
+    "code": "analysis.py:141"
+  },
+  "example_lease_needed": {
+    "value": 65,
+    "unit": "years",
+    "source": "analysis.py",
+    "code": "analysis.py:142"
+  },
+  "min_sales_rule": {
+    "value": 20,
+    "unit": "sales (assumption)",
+    "source": "analysis.py",
+    "code": "analysis.py:143"
+  },
+  "bootstrap_draws": {
+    "value": 2000,
+    "unit": "resamples (setting)",
+    "source": "analysis.py",
+    "code": "analysis.py:144"
+  },
+  "sales_now": {
+    "value": 11239,
+    "unit": "4-room sales",
+    "source": "data/processed/sensitivity.csv",
+    "code": "analysis.py:168"
+  },
+  "blocks_now": {
+    "value": 4782,
+    "unit": "blocks with a 4-room sale",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:169"
+  },
+  "within_n_now": {
+    "value": 4603,
+    "unit": "4-room sales",
+    "source": "data/processed/sensitivity.csv",
+    "code": "analysis.py:171"
+  },
+  "within_pct_now": {
+    "value": 40.9556,
+    "unit": "% of 4-room sales",
+    "source": "data/processed/sensitivity.csv",
+    "code": "analysis.py:172"
+  },
+  "within_lo_now": {
+    "value": 39.3841,
+    "unit": "%, 95% low, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:174"
+  },
+  "within_hi_now": {
+    "value": 42.6026,
+    "unit": "%, 95% high, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:175"
+  },
+  "fits_n_now": {
+    "value": 2303,
+    "unit": "4-room sales",
+    "source": "data/processed/sensitivity.csv",
+    "code": "analysis.py:171"
+  },
+  "fits_pct_now": {
+    "value": 20.4911,
+    "unit": "% of 4-room sales",
+    "source": "data/processed/sensitivity.csv",
+    "code": "analysis.py:172"
+  },
+  "fits_lo_now": {
+    "value": 19.3011,
+    "unit": "%, 95% low, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:174"
+  },
+  "fits_hi_now": {
+    "value": 21.8306,
+    "unit": "%, 95% high, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:175"
+  },
+  "short_n_now": {
+    "value": 2300,
+    "unit": "4-room sales",
+    "source": "data/processed/sensitivity.csv",
+    "code": "analysis.py:176"
+  },
+  "short_pct_now": {
+    "value": 20.4645,
+    "unit": "% of 4-room sales",
+    "source": "data/processed/sensitivity.csv",
+    "code": "analysis.py:177"
+  },
+  "short_of_within_pct_now": {
+    "value": 49.9674,
+    "unit": "% of within-budget sales that miss on lease",
+    "source": "data/processed/sensitivity.csv",
+    "code": "analysis.py:178"
+  },
+  "lease_ok_any_price_pct_now": {
+    "value": 69.935,
+    "unit": "% of 4-room sales with 65+ years, any price",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:180"
+  },
+  "typical_price_now": {
+    "value": 630000.0,
+    "unit": "S$, median 4-room",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:182"
+  },
+  "typical_area_now": {
+    "value": 93.0,
+    "unit": "sqm, median 4-room",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:183"
+  },
+  "typical_psm_now": {
+    "value": 6612.9032,
+    "unit": "S$/sqm, median 4-room",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:184"
+  },
+  "typical_lease_now": {
+    "value": 74.3333,
+    "unit": "years, median 4-room",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:185"
+  },
+  "fit_typical_area_now": {
+    "value": 93.0,
+    "unit": "sqm, median of sales that fit",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:188"
+  },
+  "short_typical_area_now": {
+    "value": 92.0,
+    "unit": "sqm, median of short-lease sales",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:189"
+  },
+  "sales_2017": {
+    "value": 8604,
+    "unit": "4-room sales",
+    "source": "data/processed/sensitivity.csv",
+    "code": "analysis.py:168"
+  },
+  "blocks_2017": {
+    "value": 3801,
+    "unit": "blocks with a 4-room sale",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:169"
+  },
+  "within_n_2017": {
+    "value": 7716,
+    "unit": "4-room sales",
+    "source": "data/processed/sensitivity.csv",
+    "code": "analysis.py:171"
+  },
+  "within_pct_2017": {
+    "value": 89.6792,
+    "unit": "% of 4-room sales",
+    "source": "data/processed/sensitivity.csv",
+    "code": "analysis.py:172"
+  },
+  "within_lo_2017": {
+    "value": 88.2947,
+    "unit": "%, 95% low, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:174"
+  },
+  "within_hi_2017": {
+    "value": 91.0676,
+    "unit": "%, 95% high, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:175"
+  },
+  "fits_n_2017": {
+    "value": 6830,
+    "unit": "4-room sales",
+    "source": "data/processed/sensitivity.csv",
+    "code": "analysis.py:171"
+  },
+  "fits_pct_2017": {
+    "value": 79.3817,
+    "unit": "% of 4-room sales",
+    "source": "data/processed/sensitivity.csv",
+    "code": "analysis.py:172"
+  },
+  "fits_lo_2017": {
+    "value": 77.7229,
+    "unit": "%, 95% low, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:174"
+  },
+  "fits_hi_2017": {
+    "value": 81.0066,
+    "unit": "%, 95% high, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:175"
+  },
+  "short_n_2017": {
+    "value": 886,
+    "unit": "4-room sales",
+    "source": "data/processed/sensitivity.csv",
+    "code": "analysis.py:176"
+  },
+  "short_pct_2017": {
+    "value": 10.2975,
+    "unit": "% of 4-room sales",
+    "source": "data/processed/sensitivity.csv",
+    "code": "analysis.py:177"
+  },
+  "short_of_within_pct_2017": {
+    "value": 11.4826,
+    "unit": "% of within-budget sales that miss on lease",
+    "source": "data/processed/sensitivity.csv",
+    "code": "analysis.py:178"
+  },
+  "lease_ok_any_price_pct_2017": {
+    "value": 89.4235,
+    "unit": "% of 4-room sales with 65+ years, any price",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:180"
+  },
+  "typical_price_2017": {
+    "value": 408000.0,
+    "unit": "S$, median 4-room",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:182"
+  },
+  "typical_area_2017": {
+    "value": 94.0,
+    "unit": "sqm, median 4-room",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:183"
+  },
+  "typical_psm_2017": {
+    "value": 4263.7363,
+    "unit": "S$/sqm, median 4-room",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:184"
+  },
+  "typical_lease_2017": {
+    "value": 79.0,
+    "unit": "years, median 4-room",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:185"
+  },
+  "fit_typical_area_2017": {
+    "value": 95.0,
+    "unit": "sqm, median of sales that fit",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:188"
+  },
+  "short_typical_area_2017": {
+    "value": 92.0,
+    "unit": "sqm, median of short-lease sales",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:189"
+  },
+  "psm_change_pct": {
+    "value": 55.0964,
+    "unit": "%, 2017 to past 12 months, nominal",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:190"
+  },
+  "sensitivity": {
+    "value": [
+      {
+        "period": "now",
+        "budget": 500000,
+        "lease_needed": 55,
+        "sales": 11239,
+        "fits": 730,
+        "short_lease": 248,
+        "over_budget": 10261,
+        "fits_pct": 6.4952,
+        "within_budget_pct": 8.7018,
+        "fits_lo": 5.8617,
+        "fits_hi": 7.1559
+      },
+      {
+        "period": "now",
+        "budget": 500000,
+        "lease_needed": 60,
+        "sales": 11239,
+        "fits": 396,
+        "short_lease": 582,
+        "over_budget": 10261,
+        "fits_pct": 3.5234,
+        "within_budget_pct": 8.7018,
+        "fits_lo": 3.0658,
+        "fits_hi": 3.9787
+      },
+      {
+        "period": "now",
+        "budget": 500000,
+        "lease_needed": 65,
+        "sales": 11239,
+        "fits": 165,
+        "short_lease": 813,
+        "over_budget": 10261,
+        "fits_pct": 1.4681,
+        "within_budget_pct": 8.7018,
+        "fits_lo": 1.1814,
+        "fits_hi": 1.7845
+      },
+      {
+        "period": "now",
+        "budget": 500000,
+        "lease_needed": 70,
+        "sales": 11239,
+        "fits": 106,
+        "short_lease": 872,
+        "over_budget": 10261,
+        "fits_pct": 0.9431,
+        "within_budget_pct": 8.7018,
+        "fits_lo": 0.7429,
+        "fits_hi": 1.1614
+      },
+      {
+        "period": "now",
+        "budget": 600000,
+        "lease_needed": 55,
+        "sales": 11239,
+        "fits": 3965,
+        "short_lease": 638,
+        "over_budget": 6636,
+        "fits_pct": 35.2789,
+        "within_budget_pct": 40.9556,
+        "fits_lo": 33.8224,
+        "fits_hi": 36.8329
+      },
+      {
+        "period": "now",
+        "budget": 600000,
+        "lease_needed": 60,
+        "sales": 11239,
+        "fits": 2950,
+        "short_lease": 1653,
+        "over_budget": 6636,
+        "fits_pct": 26.2479,
+        "within_budget_pct": 40.9556,
+        "fits_lo": 24.8855,
+        "fits_hi": 27.6942
+      },
+      {
+        "period": "now",
+        "budget": 600000,
+        "lease_needed": 65,
+        "sales": 11239,
+        "fits": 2303,
+        "short_lease": 2300,
+        "over_budget": 6636,
+        "fits_pct": 20.4911,
+        "within_budget_pct": 40.9556,
+        "fits_lo": 19.3011,
+        "fits_hi": 21.8306
+      },
+      {
+        "period": "now",
+        "budget": 600000,
+        "lease_needed": 70,
+        "sales": 11239,
+        "fits": 1884,
+        "short_lease": 2719,
+        "over_budget": 6636,
+        "fits_pct": 16.7631,
+        "within_budget_pct": 40.9556,
+        "fits_lo": 15.6669,
+        "fits_hi": 17.9563
+      },
+      {
+        "period": "now",
+        "budget": 700000,
+        "lease_needed": 55,
+        "sales": 11239,
+        "fits": 6986,
+        "short_lease": 791,
+        "over_budget": 3462,
+        "fits_pct": 62.1586,
+        "within_budget_pct": 69.1965,
+        "fits_lo": 60.3107,
+        "fits_hi": 64.0564
+      },
+      {
+        "period": "now",
+        "budget": 700000,
+        "lease_needed": 60,
+        "sales": 11239,
+        "fits": 5612,
+        "short_lease": 2165,
+        "over_budget": 3462,
+        "fits_pct": 49.9333,
+        "within_budget_pct": 69.1965,
+        "fits_lo": 48.1553,
+        "fits_hi": 51.7311
+      },
+      {
+        "period": "now",
+        "budget": 700000,
+        "lease_needed": 65,
+        "sales": 11239,
+        "fits": 4705,
+        "short_lease": 3072,
+        "over_budget": 3462,
+        "fits_pct": 41.8632,
+        "within_budget_pct": 69.1965,
+        "fits_lo": 40.1802,
+        "fits_hi": 43.5936
+      },
+      {
+        "period": "now",
+        "budget": 700000,
+        "lease_needed": 70,
+        "sales": 11239,
+        "fits": 3993,
+        "short_lease": 3784,
+        "over_budget": 3462,
+        "fits_pct": 35.5281,
+        "within_budget_pct": 69.1965,
+        "fits_lo": 33.9346,
+        "fits_hi": 37.1538
+      },
+      {
+        "period": "now",
+        "budget": 800000,
+        "lease_needed": 55,
+        "sales": 11239,
+        "fits": 8317,
+        "short_lease": 806,
+        "over_budget": 2116,
+        "fits_pct": 74.0012,
+        "within_budget_pct": 81.1727,
+        "fits_lo": 72.2123,
+        "fits_hi": 75.7286
+      },
+      {
+        "period": "now",
+        "budget": 800000,
+        "lease_needed": 60,
+        "sales": 11239,
+        "fits": 6849,
+        "short_lease": 2274,
+        "over_budget": 2116,
+        "fits_pct": 60.9396,
+        "within_budget_pct": 81.1727,
+        "fits_lo": 59.174,
+        "fits_hi": 62.6673
+      },
+      {
+        "period": "now",
+        "budget": 800000,
+        "lease_needed": 65,
+        "sales": 11239,
+        "fits": 5871,
+        "short_lease": 3252,
+        "over_budget": 2116,
+        "fits_pct": 52.2377,
+        "within_budget_pct": 81.1727,
+        "fits_lo": 50.3994,
+        "fits_hi": 53.9423
+      },
+      {
+        "period": "now",
+        "budget": 800000,
+        "lease_needed": 70,
+        "sales": 11239,
+        "fits": 5097,
+        "short_lease": 4026,
+        "over_budget": 2116,
+        "fits_pct": 45.351,
+        "within_budget_pct": 81.1727,
+        "fits_lo": 43.6099,
+        "fits_hi": 47.1167
+      },
+      {
+        "period": "2017",
+        "budget": 500000,
+        "lease_needed": 55,
+        "sales": 8604,
+        "fits": 6891,
+        "short_lease": 17,
+        "over_budget": 1696,
+        "fits_pct": 80.0907,
+        "within_budget_pct": 80.2882,
+        "fits_lo": 78.4447,
+        "fits_hi": 81.7203
+      },
+      {
+        "period": "2017",
+        "budget": 500000,
+        "lease_needed": 60,
+        "sales": 8604,
+        "fits": 6581,
+        "short_lease": 327,
+        "over_budget": 1696,
+        "fits_pct": 76.4877,
+        "within_budget_pct": 80.2882,
+        "fits_lo": 74.7225,
+        "fits_hi": 78.1494
+      },
+      {
+        "period": "2017",
+        "budget": 500000,
+        "lease_needed": 65,
+        "sales": 8604,
+        "fits": 6166,
+        "short_lease": 742,
+        "over_budget": 1696,
+        "fits_pct": 71.6643,
+        "within_budget_pct": 80.2882,
+        "fits_lo": 69.8625,
+        "fits_hi": 73.4287
+      },
+      {
+        "period": "2017",
+        "budget": 500000,
+        "lease_needed": 70,
+        "sales": 8604,
+        "fits": 4630,
+        "short_lease": 2278,
+        "over_budget": 1696,
+        "fits_pct": 53.8122,
+        "within_budget_pct": 80.2882,
+        "fits_lo": 51.811,
+        "fits_hi": 55.6847
+      },
+      {
+        "period": "2017",
+        "budget": 600000,
+        "lease_needed": 55,
+        "sales": 8604,
+        "fits": 7696,
+        "short_lease": 20,
+        "over_budget": 888,
+        "fits_pct": 89.4468,
+        "within_budget_pct": 89.6792,
+        "fits_lo": 88.0926,
+        "fits_hi": 90.83
+      },
+      {
+        "period": "2017",
+        "budget": 600000,
+        "lease_needed": 60,
+        "sales": 8604,
+        "fits": 7310,
+        "short_lease": 406,
+        "over_budget": 888,
+        "fits_pct": 84.9605,
+        "within_budget_pct": 89.6792,
+        "fits_lo": 83.4382,
+        "fits_hi": 86.4365
+      },
+      {
+        "period": "2017",
+        "budget": 600000,
+        "lease_needed": 65,
+        "sales": 8604,
+        "fits": 6830,
+        "short_lease": 886,
+        "over_budget": 888,
+        "fits_pct": 79.3817,
+        "within_budget_pct": 89.6792,
+        "fits_lo": 77.7229,
+        "fits_hi": 81.0066
+      },
+      {
+        "period": "2017",
+        "budget": 600000,
+        "lease_needed": 70,
+        "sales": 8604,
+        "fits": 5158,
+        "short_lease": 2558,
+        "over_budget": 888,
+        "fits_pct": 59.9489,
+        "within_budget_pct": 89.6792,
+        "fits_lo": 57.9644,
+        "fits_hi": 61.8014
+      },
+      {
+        "period": "2017",
+        "budget": 700000,
+        "lease_needed": 55,
+        "sales": 8604,
+        "fits": 8164,
+        "short_lease": 21,
+        "over_budget": 419,
+        "fits_pct": 94.8861,
+        "within_budget_pct": 95.1302,
+        "fits_lo": 93.8061,
+        "fits_hi": 95.8703
+      },
+      {
+        "period": "2017",
+        "budget": 700000,
+        "lease_needed": 60,
+        "sales": 8604,
+        "fits": 7769,
+        "short_lease": 416,
+        "over_budget": 419,
+        "fits_pct": 90.2952,
+        "within_budget_pct": 95.1302,
+        "fits_lo": 88.9747,
+        "fits_hi": 91.4725
+      },
+      {
+        "period": "2017",
+        "budget": 700000,
+        "lease_needed": 65,
+        "sales": 8604,
+        "fits": 7275,
+        "short_lease": 910,
+        "over_budget": 419,
+        "fits_pct": 84.5537,
+        "within_budget_pct": 95.1302,
+        "fits_lo": 83.0785,
+        "fits_hi": 85.9211
+      },
+      {
+        "period": "2017",
+        "budget": 700000,
+        "lease_needed": 70,
+        "sales": 8604,
+        "fits": 5572,
+        "short_lease": 2613,
+        "over_budget": 419,
+        "fits_pct": 64.7606,
+        "within_budget_pct": 95.1302,
+        "fits_lo": 62.7894,
+        "fits_hi": 66.5664
+      },
+      {
+        "period": "2017",
+        "budget": 800000,
+        "lease_needed": 55,
+        "sales": 8604,
+        "fits": 8492,
+        "short_lease": 21,
+        "over_budget": 91,
+        "fits_pct": 98.6983,
+        "within_budget_pct": 98.9424,
+        "fits_lo": 98.2062,
+        "fits_hi": 99.1358
+      },
+      {
+        "period": "2017",
+        "budget": 800000,
+        "lease_needed": 60,
+        "sales": 8604,
+        "fits": 8097,
+        "short_lease": 416,
+        "over_budget": 91,
+        "fits_pct": 94.1074,
+        "within_budget_pct": 98.9424,
+        "fits_lo": 93.1944,
+        "fits_hi": 94.9989
+      },
+      {
+        "period": "2017",
+        "budget": 800000,
+        "lease_needed": 65,
+        "sales": 8604,
+        "fits": 7603,
+        "short_lease": 910,
+        "over_budget": 91,
+        "fits_pct": 88.3659,
+        "within_budget_pct": 98.9424,
+        "fits_lo": 87.118,
+        "fits_hi": 89.6138
+      },
+      {
+        "period": "2017",
+        "budget": 800000,
+        "lease_needed": 70,
+        "sales": 8604,
+        "fits": 5897,
+        "short_lease": 2616,
+        "over_budget": 91,
+        "fits_pct": 68.5379,
+        "within_budget_pct": 98.9424,
+        "fits_lo": 66.7404,
+        "fits_hi": 70.2913
+      }
+    ],
+    "unit": "table",
+    "source": "data/processed/sensitivity.csv",
+    "code": "analysis.py:192"
+  },
+  "fits_change_points": {
+    "value": -58.8906,
+    "unit": "percentage points",
+    "source": "data/processed/sensitivity.csv",
+    "code": "analysis.py:202"
+  },
+  "fits_change_lo": {
+    "value": -60.7546,
+    "unit": "points, 95% low, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:204"
+  },
+  "fits_change_hi": {
+    "value": -56.8736,
+    "unit": "points, 95% high, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:205"
+  },
+  "towns_shown_now": {
+    "value": 26,
+    "unit": "towns with 20+ 4-room sales",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:260"
+  },
+  "towns_none_fit_now": {
+    "value": [
+      "BEDOK",
+      "ANG MO KIO",
+      "MARINE PARADE",
+      "CLEMENTI",
+      "GEYLANG",
+      "KALLANG/WHAMPOA",
+      "BUKIT MERAH",
+      "TOA PAYOH",
+      "CENTRAL AREA",
+      "BUKIT TIMAH",
+      "QUEENSTOWN",
+      "BISHAN"
+    ],
+    "unit": "towns with no sale that fits",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:261"
+  },
+  "towns_none_fit_2017": {
+    "value": [
+      "MARINE PARADE"
+    ],
+    "unit": "towns with no sale that fits",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:262"
+  },
+  "bedok_sales_now": {
+    "value": 556,
+    "unit": "4-room sales",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "bedok_fits_now": {
+    "value": 0,
+    "unit": "sales that fit",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "bedok_short_lease_now": {
+    "value": 282,
+    "unit": "sales, lease too short",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "bedok_fits_pct_now": {
+    "value": 0.0,
+    "unit": "%",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "bedok_fits_lo_now": {
+    "value": 0.0,
+    "unit": "%, 95% low",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "bedok_fits_hi_now": {
+    "value": 1.3168,
+    "unit": "%, 95% high",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "bedok_within_pct_now": {
+    "value": 50.7194,
+    "unit": "%",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "bedok_within_lo_now": {
+    "value": 43.0622,
+    "unit": "%, 95% low",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "bedok_within_hi_now": {
+    "value": 59.3196,
+    "unit": "%, 95% high",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "bedok_within_now": {
+    "value": 282,
+    "unit": "sales in budget",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:269"
+  },
+  "ang_mo_kio_sales_now": {
+    "value": 300,
+    "unit": "4-room sales",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "ang_mo_kio_fits_now": {
+    "value": 0,
+    "unit": "sales that fit",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "ang_mo_kio_short_lease_now": {
+    "value": 141,
+    "unit": "sales, lease too short",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "ang_mo_kio_fits_pct_now": {
+    "value": 0.0,
+    "unit": "%",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "ang_mo_kio_fits_lo_now": {
+    "value": 0.0,
+    "unit": "%, 95% low",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "ang_mo_kio_fits_hi_now": {
+    "value": 2.1321,
+    "unit": "%, 95% high",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "ang_mo_kio_within_pct_now": {
+    "value": 47.0,
+    "unit": "%",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "ang_mo_kio_within_lo_now": {
+    "value": 35.426,
+    "unit": "%, 95% low",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "ang_mo_kio_within_hi_now": {
+    "value": 60.3922,
+    "unit": "%, 95% high",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "ang_mo_kio_within_now": {
+    "value": 141,
+    "unit": "sales in budget",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:269"
+  },
+  "woodlands_sales_now": {
+    "value": 889,
+    "unit": "4-room sales",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "woodlands_fits_now": {
+    "value": 590,
+    "unit": "sales that fit",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "woodlands_short_lease_now": {
+    "value": 121,
+    "unit": "sales, lease too short",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "woodlands_fits_pct_now": {
+    "value": 66.3667,
+    "unit": "%",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "woodlands_fits_lo_now": {
+    "value": 61.0108,
+    "unit": "%, 95% low",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "woodlands_fits_hi_now": {
+    "value": 71.459,
+    "unit": "%, 95% high",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "woodlands_within_pct_now": {
+    "value": 79.9775,
+    "unit": "%",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "woodlands_within_lo_now": {
+    "value": 75.5774,
+    "unit": "%, 95% low",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "woodlands_within_hi_now": {
+    "value": 84.336,
+    "unit": "%, 95% high",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "woodlands_within_now": {
+    "value": 711,
+    "unit": "sales in budget",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:269"
+  },
+  "choa_chu_kang_sales_now": {
+    "value": 510,
+    "unit": "4-room sales",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "choa_chu_kang_fits_now": {
+    "value": 329,
+    "unit": "sales that fit",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "choa_chu_kang_short_lease_now": {
+    "value": 80,
+    "unit": "sales, lease too short",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "choa_chu_kang_fits_pct_now": {
+    "value": 64.5098,
+    "unit": "%",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "choa_chu_kang_fits_lo_now": {
+    "value": 58.2819,
+    "unit": "%, 95% low",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "choa_chu_kang_fits_hi_now": {
+    "value": 70.8083,
+    "unit": "%, 95% high",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "choa_chu_kang_within_pct_now": {
+    "value": 80.1961,
+    "unit": "%",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "choa_chu_kang_within_lo_now": {
+    "value": 74.7251,
+    "unit": "%, 95% low",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "choa_chu_kang_within_hi_now": {
+    "value": 85.4687,
+    "unit": "%, 95% high",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "choa_chu_kang_within_now": {
+    "value": 409,
+    "unit": "sales in budget",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:269"
+  },
+  "sembawang_sales_now": {
+    "value": 401,
+    "unit": "4-room sales",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "sembawang_fits_now": {
+    "value": 208,
+    "unit": "sales that fit",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "sembawang_short_lease_now": {
+    "value": 0,
+    "unit": "sales, lease too short",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "sembawang_fits_pct_now": {
+    "value": 51.8703,
+    "unit": "%",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "sembawang_fits_lo_now": {
+    "value": 44.7,
+    "unit": "%, 95% low",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "sembawang_fits_hi_now": {
+    "value": 59.9503,
+    "unit": "%, 95% high",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "sembawang_within_pct_now": {
+    "value": 51.8703,
+    "unit": "%",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "sembawang_within_lo_now": {
+    "value": 44.7,
+    "unit": "%, 95% low",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "sembawang_within_hi_now": {
+    "value": 59.9503,
+    "unit": "%, 95% high",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "sembawang_within_now": {
+    "value": 208,
+    "unit": "sales in budget",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:269"
+  },
+  "jurong_west_sales_now": {
+    "value": 611,
+    "unit": "4-room sales",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "jurong_west_fits_now": {
+    "value": 270,
+    "unit": "sales that fit",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "jurong_west_short_lease_now": {
+    "value": 223,
+    "unit": "sales, lease too short",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "jurong_west_fits_pct_now": {
+    "value": 44.1899,
+    "unit": "%",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "jurong_west_fits_lo_now": {
+    "value": 38.1757,
+    "unit": "%, 95% low",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "jurong_west_fits_hi_now": {
+    "value": 50.2379,
+    "unit": "%, 95% high",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "jurong_west_within_pct_now": {
+    "value": 80.6874,
+    "unit": "%",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "jurong_west_within_lo_now": {
+    "value": 75.9146,
+    "unit": "%, 95% low",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "jurong_west_within_hi_now": {
+    "value": 85.3587,
+    "unit": "%, 95% high",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:268"
+  },
+  "jurong_west_within_now": {
+    "value": 493,
+    "unit": "sales in budget",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:269"
+  },
+  "fit_top_towns": {
+    "value": [
+      "WOODLANDS",
+      "CHOA CHU KANG",
+      "SEMBAWANG",
+      "JURONG WEST",
+      "BUKIT PANJANG",
+      "SENGKANG"
+    ],
+    "unit": "towns, highest share that fits first",
+    "source": "data/processed/town_groups_4room.csv",
+    "code": "analysis.py:271"
+  },
+  "gap_woodlands_choa_chu_kang": {
+    "value": [
+      -6.35,
+      10.44
+    ],
+    "unit": "points, 95% range of the difference in share that fits",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:274"
+  },
+  "gap_woodlands_sembawang": {
+    "value": [
+      4.92,
+      23.32
+    ],
+    "unit": "points, 95% range of the difference in share that fits",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:274"
+  },
+  "gap_choa_chu_kang_sembawang": {
+    "value": [
+      2.99,
+      22.29
+    ],
+    "unit": "points, 95% range of the difference in share that fits",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:274"
+  },
+  "gap_sembawang_jurong_west": {
+    "value": [
+      -1.47,
+      17.55
+    ],
+    "unit": "points, 95% range of the difference in share that fits",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:274"
+  },
+  "gap_jurong_west_bukit_panjang": {
+    "value": [
+      2.24,
+      20.67
+    ],
+    "unit": "points, 95% range of the difference in share that fits",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:274"
+  },
+  "bedok_in_budget_typical_lease": {
+    "value": 52.0833,
+    "unit": "years, median",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:281"
+  },
+  "bedok_in_budget_longest_lease": {
+    "value": 61.1667,
+    "unit": "years, longest",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:282"
+  },
+  "bedok_long_lease_n": {
+    "value": 246,
+    "unit": "4-room sales with 65+ years, any price",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:283"
+  },
+  "bedok_long_lease_cheapest": {
+    "value": 604000.0,
+    "unit": "S$, cheapest with 65+ years",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:284"
+  },
+  "ang_mo_kio_in_budget_typical_lease": {
+    "value": 52.5833,
+    "unit": "years, median",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:281"
+  },
+  "ang_mo_kio_in_budget_longest_lease": {
+    "value": 57.1667,
+    "unit": "years, longest",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:282"
+  },
+  "ang_mo_kio_long_lease_n": {
+    "value": 137,
+    "unit": "4-room sales with 65+ years, any price",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:283"
+  },
+  "ang_mo_kio_long_lease_cheapest": {
+    "value": 605000.0,
+    "unit": "S$, cheapest with 65+ years",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:284"
+  },
+  "bedok_near_miss": {
+    "value": {
+      "600000/60": 13,
+      "600000/55": 83,
+      "620000/65": 2,
+      "650000/65": 9,
+      "700000/65": 26,
+      "800000/65": 84
+    },
+    "unit": "sales that would fit at other budgets / lease needs",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:289"
+  },
+  "ang_mo_kio_near_miss": {
+    "value": {
+      "600000/60": 0,
+      "600000/55": 4,
+      "620000/65": 3,
+      "650000/65": 4,
+      "700000/65": 7,
+      "800000/65": 20
+    },
+    "unit": "sales that would fit at other budgets / lease needs",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:289"
+  },
+  "leaders_by_setting": {
+    "value": {
+      "500000/55": {
+        "towns": [
+          "JURONG WEST",
+          "YISHUN"
+        ],
+        "woodlands_pct": 12.5,
+        "choa_chu_kang_pct": 10.2,
+        "towns_none_fit": 12
+      },
+      "500000/60": {
+        "towns": [
+          "JURONG WEST",
+          "BUKIT PANJANG"
+        ],
+        "woodlands_pct": 8.3,
+        "choa_chu_kang_pct": 9.8,
+        "towns_none_fit": 16
+      },
+      "500000/65": {
+        "towns": [
+          "CHOA CHU KANG",
+          "WOODLANDS",
+          "JURONG WEST",
+          "JURONG EAST"
+        ],
+        "woodlands_pct": 7.0,
+        "choa_chu_kang_pct": 7.5,
+        "towns_none_fit": 17
+      },
+      "500000/70": {
+        "towns": [
+          "CHOA CHU KANG",
+          "SEMBAWANG",
+          "JURONG EAST"
+        ],
+        "woodlands_pct": 3.0,
+        "choa_chu_kang_pct": 5.9,
+        "towns_none_fit": 17
+      },
+      "600000/55": {
+        "towns": [
+          "JURONG WEST",
+          "YISHUN",
+          "CHOA CHU KANG",
+          "WOODLANDS"
+        ],
+        "woodlands_pct": 74.7,
+        "choa_chu_kang_pct": 76.7,
+        "towns_none_fit": 3
+      },
+      "600000/60": {
+        "towns": [
+          "CHOA CHU KANG",
+          "WOODLANDS"
+        ],
+        "woodlands_pct": 68.6,
+        "choa_chu_kang_pct": 76.1,
+        "towns_none_fit": 8
+      },
+      "600000/65": {
+        "towns": [
+          "WOODLANDS",
+          "CHOA CHU KANG"
+        ],
+        "woodlands_pct": 66.4,
+        "choa_chu_kang_pct": 64.5,
+        "towns_none_fit": 12
+      },
+      "600000/70": {
+        "towns": [
+          "SEMBAWANG",
+          "WOODLANDS",
+          "CHOA CHU KANG"
+        ],
+        "woodlands_pct": 49.4,
+        "choa_chu_kang_pct": 42.4,
+        "towns_none_fit": 13
+      },
+      "700000/55": {
+        "towns": [
+          "YISHUN",
+          "JURONG WEST",
+          "CHOA CHU KANG",
+          "BUKIT PANJANG"
+        ],
+        "woodlands_pct": 93.1,
+        "choa_chu_kang_pct": 96.5,
+        "towns_none_fit": 3
+      },
+      "700000/60": {
+        "towns": [
+          "CHOA CHU KANG",
+          "BUKIT PANJANG"
+        ],
+        "woodlands_pct": 87.1,
+        "choa_chu_kang_pct": 95.9,
+        "towns_none_fit": 4
+      },
+      "700000/65": {
+        "towns": [
+          "SEMBAWANG",
+          "WOODLANDS",
+          "CHOA CHU KANG"
+        ],
+        "woodlands_pct": 84.8,
+        "choa_chu_kang_pct": 83.9,
+        "towns_none_fit": 6
+      },
+      "700000/70": {
+        "towns": [
+          "SEMBAWANG"
+        ],
+        "woodlands_pct": 65.8,
+        "choa_chu_kang_pct": 59.4,
+        "towns_none_fit": 8
+      },
+      "800000/55": {
+        "towns": [
+          "JURONG WEST",
+          "YISHUN",
+          "BUKIT PANJANG"
+        ],
+        "woodlands_pct": 94.7,
+        "choa_chu_kang_pct": 96.5,
+        "towns_none_fit": 2
+      },
+      "800000/60": {
+        "towns": [
+          "BUKIT PANJANG",
+          "PUNGGOL",
+          "SEMBAWANG",
+          "PASIR RIS",
+          "CHOA CHU KANG",
+          "SENGKANG"
+        ],
+        "woodlands_pct": 88.6,
+        "choa_chu_kang_pct": 95.9,
+        "towns_none_fit": 2
+      },
+      "800000/65": {
+        "towns": [
+          "PUNGGOL",
+          "SEMBAWANG"
+        ],
+        "woodlands_pct": 86.4,
+        "choa_chu_kang_pct": 83.9,
+        "towns_none_fit": 2
+      },
+      "800000/70": {
+        "towns": [
+          "PUNGGOL",
+          "SEMBAWANG"
+        ],
+        "woodlands_pct": 67.4,
+        "choa_chu_kang_pct": 59.4,
+        "towns_none_fit": 2
+      }
+    },
+    "unit": "budget/lease needed: leading towns, past 12 months",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:304"
+  },
+  "typical_budget_fits_n_now": {
+    "value": 3147,
+    "unit": "4-room sales",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:328"
+  },
+  "typical_budget_fits_pct_now": {
+    "value": 28.0007,
+    "unit": "% of 4-room sales that fit when budget = that period's typical price",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:329"
+  },
+  "typical_budget_fits_lo_now": {
+    "value": 25.9891,
+    "unit": "%, 95% low, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:332"
+  },
+  "typical_budget_fits_hi_now": {
+    "value": 28.6255,
+    "unit": "%, 95% high, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:333"
+  },
+  "typical_budget_within_pct_now": {
+    "value": 51.4637,
+    "unit": "% within that budget",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:334"
+  },
+  "typical_budget_fits_n_2017": {
+    "value": 3986,
+    "unit": "4-room sales",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:328"
+  },
+  "typical_budget_fits_pct_2017": {
+    "value": 46.3273,
+    "unit": "% of 4-room sales that fit when budget = that period's typical price",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:329"
+  },
+  "typical_budget_fits_lo_2017": {
+    "value": 45.3785,
+    "unit": "%, 95% low, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:332"
+  },
+  "typical_budget_fits_hi_2017": {
+    "value": 47.4492,
+    "unit": "%, 95% high, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:333"
+  },
+  "typical_budget_within_pct_2017": {
+    "value": 50.4881,
+    "unit": "% within that budget",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:334"
+  },
+  "low_price_long_lease_n_now": {
+    "value": 3147,
+    "unit": "4-room sales with 65+ years left",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:340"
+  },
+  "low_price_long_lease_pct_now": {
+    "value": 54.4087,
+    "unit": "% with 65+ years left, of 4-room sales at or below that period's typical price",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:341"
+  },
+  "low_price_long_lease_lo_now": {
+    "value": 52.3667,
+    "unit": "%, 95% low, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:344"
+  },
+  "low_price_long_lease_hi_now": {
+    "value": 56.4223,
+    "unit": "%, 95% high, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:345"
+  },
+  "high_price_long_lease_n_now": {
+    "value": 4713,
+    "unit": "4-room sales with 65+ years left",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:340"
+  },
+  "high_price_long_lease_pct_now": {
+    "value": 86.3978,
+    "unit": "% with 65+ years left, of 4-room sales above that period's typical price",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:341"
+  },
+  "high_price_long_lease_lo_now": {
+    "value": 84.9463,
+    "unit": "%, 95% low, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:344"
+  },
+  "high_price_long_lease_hi_now": {
+    "value": 87.8496,
+    "unit": "%, 95% high, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:345"
+  },
+  "low_price_long_lease_n_2017": {
+    "value": 3986,
+    "unit": "4-room sales with 65+ years left",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:340"
+  },
+  "low_price_long_lease_pct_2017": {
+    "value": 91.7587,
+    "unit": "% with 65+ years left, of 4-room sales at or below that period's typical price",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:341"
+  },
+  "low_price_long_lease_lo_2017": {
+    "value": 90.3695,
+    "unit": "%, 95% low, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:344"
+  },
+  "low_price_long_lease_hi_2017": {
+    "value": 93.0755,
+    "unit": "%, 95% high, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:345"
+  },
+  "high_price_long_lease_n_2017": {
+    "value": 3708,
+    "unit": "4-room sales with 65+ years left",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:340"
+  },
+  "high_price_long_lease_pct_2017": {
+    "value": 87.0423,
+    "unit": "% with 65+ years left, of 4-room sales above that period's typical price",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:341"
+  },
+  "high_price_long_lease_lo_2017": {
+    "value": 85.2671,
+    "unit": "%, 95% low, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:344"
+  },
+  "high_price_long_lease_hi_2017": {
+    "value": 88.678,
+    "unit": "%, 95% high, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:345"
+  },
+  "typical_budget_change_points": {
+    "value": -18.3266,
+    "unit": "percentage points",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:346"
+  },
+  "typical_budget_change_lo": {
+    "value": -20.6315,
+    "unit": "points, 95% low, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:349"
+  },
+  "typical_budget_change_hi": {
+    "value": -17.5037,
+    "unit": "points, 95% high, whole blocks",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:350"
+  },
+  "typical_price_change_pct": {
+    "value": 54.4118,
+    "unit": "%, typical 4-room price, nominal",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:351"
+  },
+  "ref_flat_lease_years": {
+    "value": 74.3333,
+    "unit": "years (assumption: median 4-room, past 12 months)",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:399"
+  },
+  "ref_flat_floor": {
+    "value": 8.0,
+    "unit": "floor (assumption: median 4-room, past 12 months)",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:400"
+  },
+  "model_sales_now": {
+    "value": 25922,
+    "unit": "sales, all flat types, past 12 months",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:445"
+  },
+  "model_r2_pct_now": {
+    "value": 81.9977,
+    "unit": "% of variation explained",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:446"
+  },
+  "coefficient_table": {
+    "value": [
+      {
+        "term": "10 more years of lease left",
+        "effect_pct": 11.7537,
+        "lo_block": 11.4813,
+        "hi_block": 12.0267,
+        "lo_hc3": 11.636,
+        "hi_hc3": 11.8714
+      },
+      {
+        "term": "3 floors higher",
+        "effect_pct": 2.3508,
+        "lo_block": 2.2487,
+        "hi_block": 2.453,
+        "lo_hc3": 2.2793,
+        "hi_hc3": 2.4224
+      },
+      {
+        "term": "1 room instead of 4 room",
+        "effect_pct": 34.0959,
+        "lo_block": 31.8166,
+        "hi_block": 36.4146,
+        "lo_hc3": 28.47,
+        "hi_hc3": 39.9681
+      },
+      {
+        "term": "2 room instead of 4 room",
+        "effect_pct": 11.9393,
+        "lo_block": 10.7689,
+        "hi_block": 13.122,
+        "lo_hc3": 11.1521,
+        "hi_hc3": 12.732
+      },
+      {
+        "term": "3 room instead of 4 room",
+        "effect_pct": 4.8294,
+        "lo_block": 4.265,
+        "hi_block": 5.3969,
+        "lo_hc3": 4.4767,
+        "hi_hc3": 5.1833
+      },
+      {
+        "term": "5 room instead of 4 room",
+        "effect_pct": -1.8422,
+        "lo_block": -2.2853,
+        "hi_block": -1.397,
+        "lo_hc3": -2.1455,
+        "hi_hc3": -1.5379
+      },
+      {
+        "term": "Executive instead of 4 room",
+        "effect_pct": 6.6845,
+        "lo_block": 5.8849,
+        "hi_block": 7.4901,
+        "lo_hc3": 6.1697,
+        "hi_hc3": 7.2017
+      },
+      {
+        "term": "Multi-generation instead of 4 room",
+        "effect_pct": 27.1151,
+        "lo_block": 19.1758,
+        "hi_block": 35.5833,
+        "lo_hc3": 20.0743,
+        "hi_hc3": 34.5688
+      }
+    ],
+    "unit": "%, block and HC3 ranges",
+    "source": "data/processed/model_coefficients.csv",
+    "code": "analysis.py:458"
+  },
+  "effect_lease_10y_pct": {
+    "value": 11.7537,
+    "unit": "% per 10 years",
+    "source": "data/processed/model_coefficients.csv",
+    "code": "analysis.py:459"
+  },
+  "effect_3_floors_pct": {
+    "value": 2.3508,
+    "unit": "% per 3 floors",
+    "source": "data/processed/model_coefficients.csv",
+    "code": "analysis.py:460"
+  },
+  "block_vs_hc3_width": {
+    "value": 1.9475,
+    "unit": "times as wide",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:461"
+  },
+  "woodlands_raw_rank": {
+    "value": 3,
+    "unit": "raw price rank, 1 = cheapest per sqm",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "woodlands_same_flat_rank": {
+    "value": 4,
+    "unit": "same-flat rank",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "woodlands_typical_lease": {
+    "value": 70.75,
+    "unit": "years, median 4-room",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "woodlands_vs_average_pct": {
+    "value": -19.7865,
+    "unit": "% vs average town, same flat",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "woodlands_raw_vs_average_pct": {
+    "value": -23.3248,
+    "unit": "% vs average town, raw price per sqm",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "choa_chu_kang_raw_rank": {
+    "value": 1,
+    "unit": "raw price rank, 1 = cheapest per sqm",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "choa_chu_kang_same_flat_rank": {
+    "value": 1,
+    "unit": "same-flat rank",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "choa_chu_kang_typical_lease": {
+    "value": 71.875,
+    "unit": "years, median 4-room",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "choa_chu_kang_vs_average_pct": {
+    "value": -23.3299,
+    "unit": "% vs average town, same flat",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "choa_chu_kang_raw_vs_average_pct": {
+    "value": -24.8934,
+    "unit": "% vs average town, raw price per sqm",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "sembawang_raw_rank": {
+    "value": 9,
+    "unit": "raw price rank, 1 = cheapest per sqm",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "sembawang_same_flat_rank": {
+    "value": 2,
+    "unit": "same-flat rank",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "sembawang_typical_lease": {
+    "value": 90.3333,
+    "unit": "years, median 4-room",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "sembawang_vs_average_pct": {
+    "value": -20.8204,
+    "unit": "% vs average town, same flat",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "sembawang_raw_vs_average_pct": {
+    "value": -11.5893,
+    "unit": "% vs average town, raw price per sqm",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "jurong_west_raw_rank": {
+    "value": 2,
+    "unit": "raw price rank, 1 = cheapest per sqm",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "jurong_west_same_flat_rank": {
+    "value": 3,
+    "unit": "same-flat rank",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "jurong_west_typical_lease": {
+    "value": 70.1667,
+    "unit": "years, median 4-room",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "jurong_west_vs_average_pct": {
+    "value": -20.4849,
+    "unit": "% vs average town, same flat",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "jurong_west_raw_vs_average_pct": {
+    "value": -24.7201,
+    "unit": "% vs average town, raw price per sqm",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "jurong_east_raw_rank": {
+    "value": 4,
+    "unit": "raw price rank, 1 = cheapest per sqm",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "jurong_east_same_flat_rank": {
+    "value": 10,
+    "unit": "same-flat rank",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "jurong_east_typical_lease": {
+    "value": 66.2917,
+    "unit": "years, median 4-room",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "jurong_east_vs_average_pct": {
+    "value": -12.9944,
+    "unit": "% vs average town, same flat",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "jurong_east_raw_vs_average_pct": {
+    "value": -21.639,
+    "unit": "% vs average town, raw price per sqm",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "bedok_raw_rank": {
+    "value": 11,
+    "unit": "raw price rank, 1 = cheapest per sqm",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "bedok_same_flat_rank": {
+    "value": 14,
+    "unit": "same-flat rank",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "bedok_typical_lease": {
+    "value": 59.6667,
+    "unit": "years, median 4-room",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "bedok_vs_average_pct": {
+    "value": 3.0502,
+    "unit": "% vs average town, same flat",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "bedok_raw_vs_average_pct": {
+    "value": -11.2547,
+    "unit": "% vs average town, raw price per sqm",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "ang_mo_kio_raw_rank": {
+    "value": 10,
+    "unit": "raw price rank, 1 = cheapest per sqm",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "ang_mo_kio_same_flat_rank": {
+    "value": 15,
+    "unit": "same-flat rank",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "ang_mo_kio_typical_lease": {
+    "value": 54.2083,
+    "unit": "years, median 4-room",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "ang_mo_kio_vs_average_pct": {
+    "value": 5.6428,
+    "unit": "% vs average town, same flat",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "ang_mo_kio_raw_vs_average_pct": {
+    "value": -11.5382,
+    "unit": "% vs average town, raw price per sqm",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:467"
+  },
+  "biggest_riser": {
+    "value": "SENGKANG",
+    "unit": "town, better value once flats are the same",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:469"
+  },
+  "biggest_faller": {
+    "value": "JURONG EAST",
+    "unit": "town, worse value once flats are the same",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:470"
+  },
+  "same_flat_order": {
+    "value": [
+      "CHOA CHU KANG",
+      "SEMBAWANG",
+      "JURONG WEST",
+      "WOODLANDS",
+      "BUKIT PANJANG",
+      "SENGKANG",
+      "BUKIT BATOK",
+      "YISHUN",
+      "PUNGGOL",
+      "JURONG EAST",
+      "PASIR RIS",
+      "HOUGANG",
+      "TAMPINES",
+      "BEDOK",
+      "ANG MO KIO",
+      "CLEMENTI",
+      "SERANGOON",
+      "GEYLANG",
+      "TOA PAYOH",
+      "KALLANG/WHAMPOA",
+      "BUKIT MERAH",
+      "QUEENSTOWN",
+      "BISHAN",
+      "MARINE PARADE",
+      "CENTRAL AREA",
+      "BUKIT TIMAH"
+    ],
+    "unit": "cheapest first",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:471"
+  },
+  "rank_corr_raw_same_flat": {
+    "value": 0.8352,
+    "unit": "Spearman",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:472"
+  },
+  "same_flat_change_min_pct": {
+    "value": 37.2259,
+    "unit": "%, 2017 to past 12 months",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:473"
+  },
+  "same_flat_change_max_pct": {
+    "value": 72.1455,
+    "unit": "%, 2017 to past 12 months",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:474"
+  },
+  "raw_order": {
+    "value": [
+      "CHOA CHU KANG",
+      "JURONG WEST",
+      "WOODLANDS",
+      "JURONG EAST",
+      "YISHUN",
+      "BUKIT PANJANG",
+      "PASIR RIS",
+      "HOUGANG",
+      "SEMBAWANG",
+      "ANG MO KIO",
+      "BEDOK",
+      "BUKIT BATOK",
+      "TAMPINES",
+      "SERANGOON",
+      "SENGKANG",
+      "GEYLANG",
+      "PUNGGOL",
+      "MARINE PARADE",
+      "BISHAN",
+      "CLEMENTI",
+      "BUKIT TIMAH",
+      "KALLANG/WHAMPOA",
+      "BUKIT MERAH",
+      "TOA PAYOH",
+      "QUEENSTOWN",
+      "CENTRAL AREA"
+    ],
+    "unit": "cheapest per sqm first",
+    "source": "data/processed/town_same_flat.csv",
+    "code": "analysis.py:486"
+  },
+  "raw_leaders_tied": {
+    "value": [
+      "CHOA CHU KANG",
+      "JURONG WEST",
+      "WOODLANDS"
+    ],
+    "unit": "cannot be told apart from the cheapest, raw price per sqm",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:487"
+  },
+  "raw_neighbours_tied": {
+    "value": 22,
+    "unit": "of 25 neighbouring pairs",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:489"
+  },
+  "same_flat_leaders_tied": {
+    "value": [
+      "CHOA CHU KANG"
+    ],
+    "unit": "cannot be told apart from the cheapest, same flat",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:492"
+  },
+  "same_flat_lead_block": {
+    "value": [
+      3.27,
+      1.82,
+      4.75
+    ],
+    "unit": "%, 2nd vs cheapest: estimate, low, high (block-clustered)",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:495"
+  },
+  "same_flat_lead_street": {
+    "value": [
+      3.27,
+      -1.11,
+      7.85
+    ],
+    "unit": "%, 2nd vs cheapest: estimate, low, high (street-clustered)",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:495"
+  },
+  "robust_min_rank_corr": {
+    "value": 0.9829,
+    "unit": "Spearman vs main model",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:508"
+  },
+  "robust_max_places": {
+    "value": 3,
+    "unit": "places",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:509"
+  },
+  "years_between_periods": {
+    "value": 8.9044,
+    "unit": "years, average sale to average sale",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:519"
+  },
+  "whatif_check_within_pct": {
+    "value": 54.7652,
+    "unit": "% of 2017's sales within S$600k if re-priced to now (compare with within_pct_now)",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:524"
+  },
+  "whatif_check_lease_pct": {
+    "value": 61.1692,
+    "unit": "% of 2017's sales with 65+ years after ageing (compare with lease_ok_any_price_pct_now)",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:526"
+  },
+  "whatif_prices_only_pct": {
+    "value": 29.9861,
+    "unit": "% of 2017's 4-room sales that would fit (DIAGNOSTIC: do not quote)",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:537"
+  },
+  "whatif_ageing_only_pct": {
+    "value": 52.1618,
+    "unit": "% of 2017's 4-room sales that would fit (DIAGNOSTIC: do not quote)",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:537"
+  },
+  "whatif_both_pct": {
+    "value": 29.7768,
+    "unit": "% of 2017's 4-room sales that would fit (DIAGNOSTIC: do not quote)",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:537"
+  },
+  "distance_pct_per_km": {
+    "value": -3.3202,
+    "unit": "% same-flat price per km from Raffles Place",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:606"
+  },
+  "distance_lo": {
+    "value": -3.882,
+    "unit": "%, 95% low",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:607"
+  },
+  "distance_hi": {
+    "value": -2.7551,
+    "unit": "%, 95% high",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:608"
+  },
+  "distance_r2_pct": {
+    "value": 77.8242,
+    "unit": "% of the difference between towns explained",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:609"
+  },
+  "distance_slope_range": {
+    "value": [
+      -4.1,
+      -2.82
+    ],
+    "unit": "% per km, across every test",
+    "source": "data/processed/distance.csv",
+    "code": "analysis.py:650"
+  },
+  "distance_ref_slopes": {
+    "value": {
+      "RAFFLES PLACE": [
+        -3.32,
+        77.8
+      ],
+      "DOWNTOWN CORE": [
+        -3.29,
+        77.2
+      ],
+      "ORCHARD": [
+        -3.69,
+        72.7
+      ],
+      "OUTRAM": [
+        -3.37,
+        76.7
+      ],
+      "ROCHOR": [
+        -3.45,
+        73.9
+      ],
+      "NOVENA": [
+        -3.84,
+        60.9
+      ]
+    },
+    "unit": "reference point: % per km, R-squared %",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:651"
+  },
+  "cheap_for_distance": {
+    "value": [
+      "BUKIT PANJANG",
+      "SENGKANG"
+    ],
+    "unit": "towns, survive every test",
+    "source": "data/processed/distance.csv",
+    "code": "analysis.py:653"
+  },
+  "dear_for_distance": {
+    "value": [
+      "BUKIT TIMAH"
+    ],
+    "unit": "towns, survive every test",
+    "source": "data/processed/distance.csv",
+    "code": "analysis.py:654"
+  },
+  "buyer_A": {
+    "value": {
+      "budget": 600000,
+      "age": 30,
+      "lease_needed": 65,
+      "fits_n": 2303,
+      "fits_pct": 20.4911,
+      "lo": 19.3011,
+      "hi": 21.8306,
+      "shortlist": [
+        "WOODLANDS",
+        "CHOA CHU KANG"
+      ]
+    },
+    "unit": "illustrative buyer",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:678"
+  },
+  "buyer_B": {
+    "value": {
+      "budget": 500000,
+      "age": 40,
+      "lease_needed": 55,
+      "fits_n": 730,
+      "fits_pct": 6.4952,
+      "lo": 5.8617,
+      "hi": 7.1559,
+      "shortlist": [
+        "JURONG WEST",
+        "YISHUN"
+      ]
+    },
+    "unit": "illustrative buyer",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:678"
+  },
+  "buyer_C": {
+    "value": {
+      "budget": 800000,
+      "age": 25,
+      "lease_needed": 70,
+      "fits_n": 5097,
+      "fits_pct": 45.351,
+      "lo": 43.6099,
+      "hi": 47.1167,
+      "shortlist": [
+        "PUNGGOL",
+        "SEMBAWANG"
+      ]
+    },
+    "unit": "illustrative buyer",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:678"
+  },
+  "buyer_close_behind": {
+    "value": [
+      {
+        "buyer": "B",
+        "town": "JURONG EAST",
+        "sales": 144,
+        "fits": 25,
+        "short_lease": 11,
+        "over_budget": 108,
+        "fits_pct": 17.36111111111111,
+        "fit_price": 480000.0,
+        "fit_area": 93.0,
+        "fit_lease": 58.25
+      },
+      {
+        "buyer": "C",
+        "town": "SENGKANG",
+        "sales": 863,
+        "fits": 802,
+        "short_lease": 0,
+        "over_budget": 61,
+        "fits_pct": 92.9316338354577,
+        "fit_price": 633444.0,
+        "fit_area": 93.0,
+        "fit_lease": 85.41666666666667
+      }
+    ],
+    "unit": "towns close behind each shortlist",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:703"
+  },
+  "budget_alone_A": {
+    "value": {
+      "rule": "too close to call (block test)",
+      "count": 5,
+      "all_over_pct": 59.0444,
+      "towns": [
+        {
+          "town": "JURONG WEST",
+          "sales": 611,
+          "within_n": 493,
+          "within_pct": 80.6874
+        },
+        {
+          "town": "CHOA CHU KANG",
+          "sales": 510,
+          "within_n": 409,
+          "within_pct": 80.1961
+        },
+        {
+          "town": "WOODLANDS",
+          "sales": 889,
+          "within_n": 711,
+          "within_pct": 79.9775
+        },
+        {
+          "town": "YISHUN",
+          "sales": 790,
+          "within_n": 617,
+          "within_pct": 78.1013
+        },
+        {
+          "town": "JURONG EAST",
+          "sales": 144,
+          "within_n": 103,
+          "within_pct": 71.5278
+        }
+      ]
+    },
+    "unit": "towns on budget alone, any lease",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:715"
+  },
+  "budget_alone_B": {
+    "value": {
+      "rule": "too close to call (block test)",
+      "count": 3,
+      "all_over_pct": 91.2982,
+      "towns": [
+        {
+          "town": "JURONG WEST",
+          "sales": 611,
+          "within_n": 169,
+          "within_pct": 27.6596
+        },
+        {
+          "town": "JURONG EAST",
+          "sales": 144,
+          "within_n": 36,
+          "within_pct": 25.0
+        },
+        {
+          "town": "YISHUN",
+          "sales": 790,
+          "within_n": 197,
+          "within_pct": 24.9367
+        }
+      ]
+    },
+    "unit": "towns on budget alone, any lease",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:715"
+  },
+  "budget_alone_C": {
+    "value": {
+      "rule": "at least 95% of sales in budget",
+      "count": 12,
+      "all_over_pct": 18.8273,
+      "towns": [
+        {
+          "town": "WOODLANDS",
+          "sales": 889,
+          "within_n": 889,
+          "within_pct": 100.0
+        },
+        {
+          "town": "CHOA CHU KANG",
+          "sales": 510,
+          "within_n": 510,
+          "within_pct": 100.0
+        },
+        {
+          "town": "JURONG EAST",
+          "sales": 144,
+          "within_n": 144,
+          "within_pct": 100.0
+        },
+        {
+          "town": "MARINE PARADE",
+          "sales": 37,
+          "within_n": 37,
+          "within_pct": 100.0
+        },
+        {
+          "town": "JURONG WEST",
+          "sales": 611,
+          "within_n": 610,
+          "within_pct": 99.8363
+        },
+        {
+          "town": "YISHUN",
+          "sales": 790,
+          "within_n": 787,
+          "within_pct": 99.6203
+        },
+        {
+          "town": "BUKIT PANJANG",
+          "sales": 381,
+          "within_n": 374,
+          "within_pct": 98.1627
+        },
+        {
+          "town": "BUKIT BATOK",
+          "sales": 594,
+          "within_n": 578,
+          "within_pct": 97.3064
+        },
+        {
+          "town": "PUNGGOL",
+          "sales": 888,
+          "within_n": 855,
+          "within_pct": 96.2838
+        },
+        {
+          "town": "SEMBAWANG",
+          "sales": 401,
+          "within_n": 386,
+          "within_pct": 96.2594
+        },
+        {
+          "town": "PASIR RIS",
+          "sales": 292,
+          "within_n": 280,
+          "within_pct": 95.8904
+        },
+        {
+          "town": "HOUGANG",
+          "sales": 586,
+          "within_n": 557,
+          "within_pct": 95.0512
+        }
+      ]
+    },
+    "unit": "towns on budget alone, any lease",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:715"
+  },
+  "bedok_in_budget_lease_ends_age": {
+    "value": 82.0833,
+    "unit": "age of the example buyer when that lease runs out",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:718"
+  },
+  "bedok_in_budget_lease_gap": {
+    "value": 12.9167,
+    "unit": "years short of the lease needed",
+    "source": "data/raw/ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+    "code": "analysis.py:720"
+  },
+  "buyer_shortlists": {
+    "value": [
+      {
+        "buyer": "A",
+        "budget": 600000,
+        "age": 30,
+        "lease_needed": 65,
+        "town": "WOODLANDS",
+        "sales": 889,
+        "fits": 590,
+        "short_lease": 121,
+        "over_budget": 178,
+        "fits_pct": 66.3667,
+        "lo": 61.0108,
+        "hi": 71.459,
+        "clear_of_next": true,
+        "next_town": "SEMBAWANG",
+        "fit_price": 542694.0,
+        "fit_area": 100.0,
+        "fit_lease": 70.75,
+        "same_flat_rank": 4,
+        "raw_rank": 3,
+        "km": 18.7298
+      },
+      {
+        "buyer": "A",
+        "budget": 600000,
+        "age": 30,
+        "lease_needed": 65,
+        "town": "CHOA CHU KANG",
+        "sales": 510,
+        "fits": 329,
+        "short_lease": 80,
+        "over_budget": 101,
+        "fits_pct": 64.5098,
+        "lo": 58.2819,
+        "hi": 70.8083,
+        "clear_of_next": true,
+        "next_town": "SEMBAWANG",
+        "fit_price": 545000.0,
+        "fit_area": 102.0,
+        "fit_lease": 72.1667,
+        "same_flat_rank": 1,
+        "raw_rank": 1,
+        "km": 16.1508
+      },
+      {
+        "buyer": "B",
+        "budget": 500000,
+        "age": 40,
+        "lease_needed": 55,
+        "town": "JURONG WEST",
+        "sales": 611,
+        "fits": 167,
+        "short_lease": 2,
+        "over_budget": 442,
+        "fits_pct": 27.3322,
+        "lo": 22.734,
+        "hi": 32.0923,
+        "clear_of_next": true,
+        "next_town": "JURONG EAST",
+        "fit_price": 480000.0,
+        "fit_area": 103.0,
+        "fit_lease": 61.5833,
+        "same_flat_rank": 3,
+        "raw_rank": 2,
+        "km": 17.5074
+      },
+      {
+        "buyer": "B",
+        "budget": 500000,
+        "age": 40,
+        "lease_needed": 55,
+        "town": "YISHUN",
+        "sales": 790,
+        "fits": 195,
+        "short_lease": 2,
+        "over_budget": 593,
+        "fits_pct": 24.6835,
+        "lo": 20.5159,
+        "hi": 28.7487,
+        "clear_of_next": false,
+        "next_town": "JURONG EAST",
+        "fit_price": 475000.0,
+        "fit_area": 84.0,
+        "fit_lease": 59.6667,
+        "same_flat_rank": 8,
+        "raw_rank": 5,
+        "km": 14.5834
+      },
+      {
+        "buyer": "C",
+        "budget": 800000,
+        "age": 25,
+        "lease_needed": 70,
+        "town": "PUNGGOL",
+        "sales": 888,
+        "fits": 855,
+        "short_lease": 0,
+        "over_budget": 33,
+        "fits_pct": 96.2838,
+        "lo": 94.4804,
+        "hi": 97.8866,
+        "clear_of_next": true,
+        "next_town": "SENGKANG",
+        "fit_price": 675000.0,
+        "fit_area": 93.0,
+        "fit_lease": 88.5,
+        "same_flat_rank": 9,
+        "raw_rank": 17,
+        "km": 14.9341
+      },
+      {
+        "buyer": "C",
+        "budget": 800000,
+        "age": 25,
+        "lease_needed": 70,
+        "town": "SEMBAWANG",
+        "sales": 401,
+        "fits": 386,
+        "short_lease": 0,
+        "over_budget": 15,
+        "fits_pct": 96.2594,
+        "lo": 92.7897,
+        "hi": 98.9665,
+        "clear_of_next": false,
+        "next_town": "SENGKANG",
+        "fit_price": 591444.0,
+        "fit_area": 93.0,
+        "fit_lease": 88.25,
+        "same_flat_rank": 2,
+        "raw_rank": 9,
+        "km": 19.3454
+      }
+    ],
+    "unit": "table",
+    "source": "data/processed/buyer_shortlists.csv",
+    "code": "analysis.py:721"
+  }
+}

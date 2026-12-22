@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - design/generated/web/*
+    - dashboard_view.js
+    - dashboard_logic.js
+    - figures/**
+    - slides.pdf
+    - report.pdf
+    - "!_archive/**"      # old drafts must never reach the website
+    - "!_review/**"
+  render:
+    - index.qmd
+    - dashboard.qmd
+    - slides.qmd
+    - report.qmd
+
+lang: en-SG
+execute:
+  echo: false
+  warning: false
+
+format:
+  html:
+    theme: none
+    minimal: true
+    toc: false
+    css: [design/generated/tokens.css, site/site.css, report.css]
+    include-in-header:
+      text: |
+        <link rel="preload" href="design/generated/web/source-serif-4.woff" as="font" type="font/woff" crossorigin>
+        <link rel="preload" href="design/generated/web/inter.woff" as="font" type="font/woff" crossorigin>
+    include-before-body: site/nav.html
+    include-after-body: site/footer.html

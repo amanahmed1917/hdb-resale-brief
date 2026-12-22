@@ -1,0 +1,86 @@
+{
+  "raw_file": "ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv",
+  "raw_sha256": "a7eeababd6f2b34c7c0254fbdca5dfdf9408c7b2d3087f6b571e9b8e0aab6799",
+  "rows": 247382,
+  "first_month": "2017-01",
+  "latest_month": "2026-12",
+  "missing_months": [],
+  "towns": 26,
+  "flat_types": {
+    "4 ROOM": 105109,
+    "5 ROOM": 60638,
+    "3 ROOM": 58573,
+    "EXECUTIVE": 17664,
+    "2 ROOM": 5214,
+    "MULTI-GENERATION": 95,
+    "1 ROOM": 89
+  },
+  "blank_cells": 0,
+  "exact_duplicate_extra_rows": 320,
+  "unusual_floor_area_rows": 10079,
+  "unusual_price_per_sqm_rows": 9748,
+  "remaining_lease_unparsed": 0,
+  "remaining_lease_min_years": 39.0,
+  "remaining_lease_max_years": 97.75,
+  "remaining_lease_inconsistent_rows": 1,
+  "rows_by_month_latest_year": {
+    "2026-01": 2338,
+    "2026-02": 1661,
+    "2026-03": 2042,
+    "2026-04": 1933,
+    "2026-05": 2126,
+    "2026-06": 2124,
+    "2026-07": 2647,
+    "2026-08": 2517,
+    "2026-09": 2238,
+    "2026-10": 2167,
+    "2026-11": 2105,
+    "2026-12": 1418
+  },
+  "min_sales_tests": {
+    "10": {
+      "annual_4room_cells_below": 0,
+      "annual_4room_cells_total": 260,
+      "annual_4room_towns_affected": [],
+      "quarterly_cells_shown": 3580,
+      "quarterly_cells_with_any_sale": 4923,
+      "quarterly_grid_size": 7280,
+      "share_of_sales_in_shown_quarterly_cells": 0.9776
+    },
+    "20": {
+      "annual_4room_cells_below": 4,
+      "annual_4room_cells_total": 260,
+      "annual_4room_towns_affected": [
+        "BUKIT TIMAH"
+      ],
+      "quarterly_cells_shown": 2993,
+      "quarterly_cells_with_any_sale": 4923,
+      "quarterly_grid_size": 7280,
+      "share_of_sales_in_shown_quarterly_cells": 0.9434
+    },
+    "30": {
+      "annual_4room_cells_below": 10,
+      "annual_4room_cells_total": 260,
+      "annual_4room_towns_affected": [
+        "BUKIT TIMAH",
+        "MARINE PARADE"
+      ],
+      "quarterly_cells_shown": 2482,
+      "quarterly_cells_with_any_sale": 4923,
+      "quarterly_grid_size": 7280,
+      "share_of_sales_in_shown_quarterly_cells": 0.8932
+    }
+  },
+  "median_sampling_error_by_n": {
+    "5": 0.1631,
+    "10": 0.1159,
+    "20": 0.0823,
+    "30": 0.0655,
+    "50": 0.0484
+  },
+  "median_sampling_error_by_n_whole_blocks": {
+    "10": 0.2027,
+    "20": 0.1478,
+    "30": 0.1269
+  }
+}

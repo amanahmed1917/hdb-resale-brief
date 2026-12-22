@@ -1,0 +1,13 @@
+.venv
+.secrets
+__pycache__
+.quarto
+_site
+.DS_Store
+*.env*
+
+/.quarto/
+**/*.quarto_ipynb
+_archive/
+_review/
+CLAUDE.md

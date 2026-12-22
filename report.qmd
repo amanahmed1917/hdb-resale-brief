@@ -1,0 +1,232 @@
+---
+title: "Can you afford a flat that lasts?"
+jupyter: python3
+---
+
+```{python}
+#| include: false
+from _numbers import *
+```
+
+::::: {.report}
+:::: {.spread .first}
+[S\$600,000 covers `{python} pc("within_pct_now")` of recent 4-room HDB resale sales. Only `{python} pc("fits_pct_now")` also had enough lease left for a buyer aged 30.]{.lede}
+
+::: {.text}
+A cheap flat is often cheap because its lease is short. Search on budget alone and you get the wrong shortlist. This report adds the lease, then asks what changed since 2017, where both work, and what to do about it.
+
+**Why the lease matters.** An HDB flat's lease runs down. If it does not last until the youngest buyer is 95, the CPF savings they can use, and the size of an HDB loan, may be reduced ([CPF Board](https://www.cpf.gov.sg/member/infohub/educational-resources/how-much-cpf-oa-can-you-use-for-your-next-home), [HDB](https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/housing-loan/housing-loan-from-hdb), both read on 23 December 2026). So we use one yardstick: **the lease you need is 95 minus the youngest buyer's age.** It is not a ban. Flats with shorter leases can still be bought.
+
+**Three groups.** Every sale falls into one. It **fits** (in budget, enough lease), has a **short lease** (in budget, too little lease), or is **over budget**.
+:::
+
+::: {.side}
+**Our buyer** is an example: aged `{python} str(AGE)`, buying a 4-room flat with `{python} money(BUDGET)`, so needing `{python} str(LEASE)` years of lease.
+
+**Budget** is the sale price only: no stamp duty, grants or renovation.
+
+**The past 12 months** are December 2025 to November 2026.
+
+**Typical** means the middle sale, the median.
+:::
+::::
+
+:::: {.spread}
+## S\$600,000 covers `{python} pc("within_pct_now")` of recent 4-room sales, but only `{python} pc("fits_pct_now")` once the lease must last to age 95
+
+::: {.text}
+Of `{python} n("sales_now")` sales, `{python} n("within_n_now")` were in budget. Half of those, `{python} n("short_n_now")`, had too little lease. That leaves `{python} n("fits_n_now")`.
+
+These are shares of sales that happened, not of flats for sale now, and not your chance of finding one.
+:::
+
+::: {.side}
+[`{python} pc("fits_pct_now")`]{.key-figure}
+of 4-room sales fit. The 95% range is `{python} rng("fits_pct_now")`; the appendix explains ranges.
+:::
+
+```{python}
+#| output: asis
+print(figure("02_split.svg", f"All {n('sales_now')} 4-room sales, past 12 months.",
+  "One bar for all 4-room sales. 41% were within S$600,000. 20% also had at least 65 years of lease left."))
+```
+::::
+
+:::: {.spread .new-page}
+## Even when the budget rises with prices, the share that fits fell from `{python} pc("typical_budget_fits_pct_2017")` to `{python} pc("typical_budget_fits_pct_now")`
+
+::: {.text}
+Hold the budget at `{python} money(BUDGET)` and the share that fits falls from `{python} pc("fits_pct_2017")` to `{python} pc("fits_pct_now")`. That flatters 2017. It is the same dollar amount in both years, while the typical price rose from `{python} money("typical_price_2017")` to `{python} money("typical_price_now")`.
+
+So set the budget at each period's typical price instead. About half of sales are then in budget in both periods, and the drop comes from lease. At or below the typical price, `{python} pc("low_price_long_lease_pct_2017")` of sales had `{python} str(LEASE)` or more years left in 2017, and `{python} pc("low_price_long_lease_pct_now")` do now. Above it, little changed: `{python} pc("high_price_long_lease_pct_2017")` then, `{python} pc("high_price_long_lease_pct_now")` now.
+:::
+
+::: {.side}
+[`{python} pc("typical_budget_fits_pct_now")`]{.key-figure}
+fit a typical-price budget now (95% range `{python} rng("typical_budget_fits_pct_now")`), down from `{python} pc("typical_budget_fits_pct_2017")` in 2017 (`{python} rng("typical_budget_fits_pct_2017")`).
+
+**A yardstick.** The age-95 rule began in May 2019. For 2017 we apply it backwards.
+:::
+
+```{python}
+#| output: asis
+print(figure("03_slopes.svg", f"Share of 4-room sales that were within budget and had {LEASE} or more years of lease left.",
+  "Two slopes. Budget at each period's typical price: 46% in 2017, 28% now. Same S$600,000: 79% in 2017, 20% now.",
+  source="Source: HDB resale flat prices, data.gov.sg. Calendar 2017, and Dec 2025 to Nov 2026. Not adjusted for inflation."))
+```
+::::
+
+:::: {.spread}
+## In Bedok and Ang Mo Kio, about half of sales fit the budget, and none of those had the lease
+
+::: {.text}
+On price alone, both towns look promising: `{python} n("bedok_within_now")` of `{python} n("bedok_sales_now")` sales in Bedok and `{python} n("ang_mo_kio_within_now")` of `{python} n("ang_mo_kio_sales_now")` in Ang Mo Kio were in budget. But those flats typically had `{python} n("bedok_in_budget_typical_lease")` and `{python} n("ang_mo_kio_in_budget_typical_lease")` years left, not `{python} str(LEASE)`.
+
+The line is close, though. The cheapest sale with enough lease went for `{python} money("bedok_long_lease_cheapest")` in Bedok and `{python} money("ang_mo_kio_long_lease_cheapest")` in Ang Mo Kio. None sold does not mean none exist.
+:::
+
+::: {.side}
+[None]{.key-figure}
+of the `{python} n("bedok_within_now")` in-budget sales in Bedok, or the `{python} n("ang_mo_kio_within_now")` in Ang Mo Kio, had `{python} str(LEASE)` years of lease left.
+:::
+
+```{python}
+#| output: asis
+print(figure("04_empty_corner.svg", "Each dot is one 4-room sale, past 12 months, by price and years of lease left.",
+  "Dot plots of price against lease left for Bedok and Ang Mo Kio. No sale is within S$600,000 with at least 65 years left."))
+```
+::::
+
+:::: {.spread .new-page}
+## At S\$600,000, `{python} towns(A)` are where budget and lease most often meet
+
+::: {.text}
+In Woodlands, `{python} n("woodlands_fits_now")` of `{python} n("woodlands_sales_now")` sales fit. In Choa Chu Kang, `{python} n("choa_chu_kang_fits_now")` of `{python} n("choa_chu_kang_sales_now")` did. The two are too close to call, but both are clearly ahead of Sembawang in third, at `{python} pc("sembawang_fits_pct_now")`.
+
+They sit in the north and north-west. Nearer the centre the picture flips. In `{python} str(len(V["towns_none_fit_now"]))` of `{python} n("towns_shown_now")` towns, no sale fitted: every one was over budget or too short on lease.
+:::
+
+::: {.side}
+[`{python} pc("woodlands_fits_pct_now")`]{.key-figure}
+of Woodlands' 4-room sales fit, the most of any town. Choa Chu Kang follows at `{python} pc("choa_chu_kang_fits_pct_now")`.
+:::
+
+```{python}
+#| output: asis
+print(figure("05_map.svg", f"Share of 4-room sales that fit: within {money(BUDGET)}, {LEASE}+ years left.",
+  "Map of HDB towns. Woodlands and Choa Chu Kang are darkest. In twelve central and eastern towns no sale fits.", "main", ""))
+```
+
+::: {.side .low}
+**Darker teal** means more sales fit. **Striped towns** had none. The stronger the stripes, the more sales were in budget but on too short a lease.
+
+**White areas** have no HDB town in this data, or too few sales. Here, all `{python} n("towns_shown_now")` towns had enough.
+
+**The map is approximate.** HDB towns and planning areas do not match exactly.
+:::
+
+```{python}
+#| output: asis
+print(figure("09_signature.svg", f"Every town's 4-room sales, past 12 months. Budget {money(BUDGET)}, {LEASE} years of lease needed.",
+  "Bars for 26 towns split into fits, short lease and over budget, sorted by the share that fits.",
+  source="Sources: HDB resale flat prices and URA planning areas, data.gov.sg. Dec 2025 to Nov 2026. Not adjusted for inflation."))
+assert len(V["towns_none_fit_now"]) == 12
+```
+::::
+
+:::: {.spread .new-page}
+## Choa Chu Kang is cheap; Bedok and Ang Mo Kio just have older flats
+
+::: {.text}
+Towns sell different mixes of old and new, high and low. So we also estimated the price of the *same* flat in every town: equal type, lease, floor and month of sale.
+
+Per square metre, Choa Chu Kang is `{python} pc("choa_chu_kang_raw_vs_average_pct")` below the average town on raw price, and still `{python} pc("choa_chu_kang_vs_average_pct")` below for the same flat. Bedok goes from `{python} pc("bedok_raw_vs_average_pct")` below to `{python} pc("bedok_vs_average_pct")` above, and Ang Mo Kio from `{python} pc("ang_mo_kio_raw_vs_average_pct")` below to `{python} pc("ang_mo_kio_vs_average_pct")` above. Once the flats are equal, their discount disappears.
+
+Jurong East's shrinks too, from `{python} pc("jurong_east_raw_vs_average_pct")` to `{python} pc("jurong_east_vs_average_pct")`. Sembawang goes the other way. Its flats are newer, and for the same flat it is cheaper than its raw price suggests.
+:::
+
+::: {.side}
+[`{python} pc("choa_chu_kang_vs_average_pct")`]{.key-figure}
+below the average town: Choa Chu Kang's price for the same flat, the lowest estimate of the `{python} n("towns_shown_now")` towns.
+
+**Estimates.** These come from a model of `{python} n("model_sales_now")` sales. They show associations, not causes.
+:::
+
+```{python}
+#| output: asis
+print(figure("06_same_flat.svg", "4-room price per sqm against the average town. Hollow dot: raw price. Solid dot: the same flat.",
+  "Raw and same-flat price against the average town for all 26 towns, with the typical lease left in each."))
+```
+::::
+
+:::: {.spread .new-page}
+## The trade-off is distance: same-flat prices fall about `{python} pc("distance_pct_per_km")` per km from the centre
+
+::: {.text}
+The towns where budget and lease meet are far out: the six on the shortlists below sit `{python} fmt(min(KM))` to `{python} fmt(max(KM))` km from Raffles Place. `{python} towns(V["cheap_for_distance"][::-1])` are nearer, and stay cheap for their distance in every check.
+:::
+
+::: {.side}
+[`{python} pc("distance_pct_per_km")`]{.key-figure}
+lower for each km (95% range `{python} f"{abs(V['distance_hi']):.1f}% to {abs(V['distance_lo']):.1f}%"`). A straight line on a map, not commute time.
+:::
+
+```{python}
+#| output: asis
+print(figure("07_distance.svg", "Each dot is a town: price per sqm of one identical 4-room flat, against distance to Raffles Place.",
+  "Same-flat price per square metre falls with distance to Raffles Place. Sengkang and Bukit Panjang sit well below the line.",
+  source="Sources: HDB resale flat prices and URA planning areas, data.gov.sg. Past 12 months. Not adjusted for inflation."))
+```
+::::
+
+:::: {.spread}
+## Check the lease too: for our buyer, five towns become two
+
+::: {.text}
+On budget alone, our buyer cannot separate five towns: `{python} towns([x["town"] for x in V["budget_alone_A"]["towns"]])` each had `{python} fmt(min(x["within_pct"] for x in V["budget_alone_A"]["towns"]))`% to `{python} fmt(max(x["within_pct"] for x in V["budget_alone_A"]["towns"]))`% of sales in budget. Ask for `{python} str(LEASE)` years of lease too, and two are left.
+
+With `{python} money(800000)`, more sales miss on lease than on price. With `{python} money(500000)`, budget is the main limit: `{python} fmt(V["budget_alone_B"]["all_over_pct"])`% of all 4-room sales cost more.
+:::
+
+::: {.side}
+**The shortlist** is the leading town and every town too close to call with it. **Close behind** means not clearly below every town on the list.
+:::
+
+```{python}
+#| output: asis
+print(buyers())
+```
+
+::: {.text}
+Whoever you are: work out the lease you need, then your budget, then look at towns. Check the actual flat's lease, ask CPF Board and HDB what you could use, and weigh the commute.
+:::
+::::
+
+:::: {.spread .new-page}
+## Appendix: method, limits, sources and licence
+
+::: {.wide}
+[**If the example changes.** Share of 4-room sales that fit, past 12 months, by budget and lease needed:]{.lead-in}
+
+```{python}
+#| output: asis
+print(sensitivity())
+```
+
+**Ranges and ties.** Flats in one block sell at similar prices, so we redraw whole blocks, not single sales, `{python} n("bootstrap_draws")` times. The 95% range holds the middle 95% of results. If the range of a difference includes zero, we call it a tie. A town with fewer than `{python} n("min_sales_rule")` sales is not shown; that cut-off is our assumption. The dashboard has no block data, so it uses a more cautious formula and calls ties slightly more often.
+
+**The same flat.** For each of `{python} n("model_sales_now")` sales of every flat type: log(price per sqm) = town + flat type + lease left + floor + month + error. It explains `{python} pc("model_r2_pct_now")` of the variation in price. The flat priced in every town is a 4-room with `{python} n("ref_flat_lease_years")` years left on floor `{python} n("ref_flat_floor")`, the typical values. The table shows ranges that allow for blocks being alike, and HC3 ranges, which only allow uneven noise. For towns, the block ranges are about `{python} f"{V['block_vs_hc3_width']:.1f}"` times as wide, so we use those.
+
+```{python}
+#| output: asis
+print(coefficients())
+```
+
+A curved lease effect, adding the flat model, or using 4-room flats only moves no town more than `{python} n("robust_max_places")` places. **Distance** runs from Raffles Place MRT to the centre of each town's URA planning area. We dropped each town in turn and moved the reference points: the fall ranged from `{python} f"{abs(V['distance_slope_range'][1]):.1f}% to {abs(V['distance_slope_range'][0]):.1f}%"` per km.
+
+**Limits.** These are past sales, not listings. The data says nothing about commute, condition or amenities. HDB towns and URA planning areas are not identical, so the map is approximate. Prices are not adjusted for inflation. The results are associations, not causes, and not financial advice.
+
+**Reproduce it.** The file holds `{python} n("sales_total_file")` sales. Every figure here is written by `analysis.py` to `key_numbers.json`, with its source and code line.
+:::
+::::
+:::::

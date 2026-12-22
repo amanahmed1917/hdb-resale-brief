@@ -1,0 +1,16 @@
+---
+title: "Check your own budget and age"
+format:
+  html:
+    css: [design/generated/tokens.css, site/site.css, dashboard.css]
+---
+
+```{ojs}
+//| output: false
+import {dashboard} from "./dashboard_view.js"
+D = FileAttachment("data/processed/dashboard_data.json").json()   // built by make_dashboard_data.py
+```
+
+```{ojs}
+dashboard(D)
+```

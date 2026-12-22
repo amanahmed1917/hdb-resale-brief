@@ -1,0 +1,58 @@
+/* Landing page and report. Colours, fonts and sizes are variables from design/tokens.json; shared rules are in site/site.css. */
+#title-block-header { padding-top: var(--s5); }
+h1 { font-size: var(--size-display); line-height: 1.2; margin: 0; }
+h2 { font-size: var(--size-heading); line-height: 1.25; margin: var(--s5) 0 var(--s1); text-wrap: balance; }
+main p { margin: 0 0 var(--s2); } b, strong { font-weight: var(--w-strong); }
+figure { margin: 0; } figure img { display: block; width: 100%; height: auto; }
+.source { font-size: var(--size-small); color: var(--text-2); }
+.quarto-title-meta, .anchorjs-link { display: none; }
+
+/* landing page */
+.lede { display: block; font: var(--w-strong) var(--size-heading)/1.35 var(--headline); max-width: 34em; margin: var(--s2) 0 var(--s4); }
+.landing > p:last-child { max-width: var(--text-max); margin: var(--s4) 0; }
+.doors { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s3); margin-bottom: var(--s3); }
+.doors a { display: block; background: var(--panel); border-top: 2px solid var(--over-line); padding: var(--s2) var(--s3) var(--s3); text-decoration: none; }
+.doors a:hover { background: var(--rule); } .doors a.main { background: var(--text); color: var(--background); border-color: var(--text); }
+.doors b { display: block; text-decoration: underline; text-underline-offset: 3px; } .doors span { font-size: var(--size-small); }
+span.source { display: block; max-width: 100ch; }
+
+/* report: a text column of about 70 characters and a narrow side column; charts may cross both */
+.report { max-width: 860px; }
+.report > p, .report .text, .report .spread > * { max-width: 34em; }
+.report .spread { display: grid; grid-template-columns: 34em minmax(0, 1fr); column-gap: var(--s4); align-items: start; }
+.report .spread > * { grid-column: 1; min-width: 0; }
+.report .spread > h2, .report .spread > figure.wide, .report .spread > .wide, .report .spread > .buyers, .report .spread > .lede, .report .spread > p:has(> .lede) { grid-column: 1 / -1; max-width: none; }
+.report .spread > .side { grid-column: 2; font-size: var(--size-note); line-height: 1.45; color: var(--text-2); border-top: 1px solid var(--over-line); padding-top: var(--s1); margin-top: 5px; }
+.report .side p { margin: 0 0 var(--s1); } .side b, .side strong { color: var(--text); }
+.key-figure { display: block; font: var(--w-strong) var(--size-display)/1.1 var(--headline); color: var(--text); }
+.report .lede { margin: 0 0 var(--s3); max-width: none; }
+.report figure { margin: var(--s3) 0; } .report .low { align-self: end; margin-bottom: var(--s3); }
+.report figcaption { font-size: var(--size-note); color: var(--text-2); margin-bottom: var(--s1); }
+.report figure .source { margin: var(--s1) 0 0; }
+.bar { display: flex; gap: var(--gap); height: var(--bar); } .part { flex: 0 1 0; min-width: 2px; }
+.buyers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s4); margin: var(--s2) 0 var(--s3); font-size: var(--size-note); line-height: 1.4; }
+.buyer { border-top: 1px solid var(--over-line); padding-top: var(--s1); } .buyer.ours { border-top: 2px solid var(--text); } .report .buyers p { margin: 0; }
+.who { font-size: var(--size-body); font-weight: var(--w-strong); } .quiet { color: var(--text-2); } .report .buyers .then, .report .buyers .town, .report .buyers .close-behind { margin-top: var(--s1); }
+.town { display: flex; justify-content: space-between; font: var(--w-strong) var(--size-heading)/1.2 var(--headline); } .buyers .town { font-size: calc(var(--size-body) * 1.2); } .town span:last-child { color: var(--fits); } .limit { font-weight: var(--w-strong); }
+table.grid { width: 100%; border-collapse: collapse; font-size: var(--size-small); margin: var(--s2) 0 var(--s3); font-feature-settings: "tnum", "lnum"; }
+.grid th, .grid td { text-align: right; font-weight: var(--w-regular); border-bottom: 1px solid var(--rule); padding: 5px 0 5px var(--s1); }
+.grid th:first-child { text-align: left; padding-left: 0; } .grid thead th { color: var(--text-2); border-bottom-color: var(--over-line); vertical-align: bottom; } .grid .example { font-weight: var(--w-strong); }
+.report ul { margin: 0 0 var(--s2); padding-left: 1.2em; } .report li { margin-bottom: 4px; }
+
+@media screen and (max-width: 720px) {
+  #title-block-header { padding-top: var(--s4); }
+  .doors, .buyers { grid-template-columns: minmax(0, 1fr); gap: var(--s2); }
+  
+  .report .spread { grid-template-columns: minmax(0, 1fr); } .report .spread > .side { grid-column: 1; margin: var(--s1) 0 var(--s2); }
+}
+@page { size: A4; margin: 16mm 19mm 16mm; @bottom-right { content: counter(page); font-family: Inter; font-size: 7.5pt; } }
+@media print {
+  body { padding: 0; max-width: none; } .site-nav, .skip, .go { display: none; }
+  #title-block-header { padding-top: 0; }
+  .report { max-width: none; } h2 { margin: 0 0 6px; break-after: avoid; } .report .new-page { break-before: page; }
+  main p { margin-bottom: 9px; } p:has(.lead-in) { break-after: avoid; } .grid th, .grid td { padding-block: 3px; }
+  .report figure { margin: 12px 0 0; } .text p:last-child { margin-bottom: 0; } .report .spread { margin-bottom: var(--s4); } .report .buyers { margin: 14px 0 10px; } .report .low { margin-bottom: 0; }
+  figure, .buyers, table.grid, tr { break-inside: avoid; } figcaption { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; } .site-footer { margin-top: var(--s2); padding: var(--s2) 0 0; } .site-footer p { max-width: none; }
+  * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}

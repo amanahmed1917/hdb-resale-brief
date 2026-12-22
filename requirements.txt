@@ -1,0 +1,10 @@
+# Python packages used by this project (Python 3.14). Quarto and Google Chrome are installed separately.
+pandas==3.1.2
+numpy==2.5.5
+statsmodels==0.15.0
+matplotlib==3.11.2
+fonttools==4.69.1
+PyYAML==6.0.5
+nbclient==0.11.0
+nbformat==5.11.1
+ipykernel==7.4.0

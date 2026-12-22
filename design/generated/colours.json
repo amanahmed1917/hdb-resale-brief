@@ -1,0 +1,18 @@
+{
+  "fits": "#0f766e",
+  "short": "#b45309",
+  "short_line": "#c67a42",
+  "over": "#c5cad3",
+  "over_line": "#7f8997",
+  "over_dot": "#a3acb9",
+  "text": "#1f2937",
+  "text_2": "#4b5563",
+  "background": "#f7f7f5",
+  "panel": "#ffffff",
+  "rule": "#dcdee1",
+  "fits_1": "#cae1df",
+  "fits_2": "#93c1be",
+  "fits_3": "#529c97",
+  "fits_4": "#0f766e",
+  "fits_wash": "#ecf4f3"
+}
