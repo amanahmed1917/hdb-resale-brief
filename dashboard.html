@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-SG" xml:lang="en-SG"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Check your own budget and age</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script type="module" src="site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
+<link rel="preload" href="design/generated/web/source-serif-4.woff" as="font" type="font/woff" crossorigin="">
+<link rel="preload" href="design/generated/web/inter.woff" as="font" type="font/woff" crossorigin="">
+
+
+<link rel="stylesheet" href="design/generated/tokens.css">
+<link rel="stylesheet" href="site/site.css">
+<link rel="stylesheet" href="report.css">
+<link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+<a class="skip" href="#quarto-document-content">Skip to content</a>
+<nav class="site-nav" aria-label="This project">
+  <a class="brand" href="index.html">Can you afford a flat that lasts?</a>
+  <span><a href="dashboard.html">Dashboard</a> <a href="slides.html">Slides</a> <a href="report.html">Report</a></span>
+</nav>
+<script>
+  for (const a of document.querySelectorAll(".site-nav a")) if (a.pathname === location.pathname) a.setAttribute("aria-current", "page");
+</script>
+
+<header id="title-block-header">
+<h1 class="title">Check your own budget and age</h1>
+
+</header>
+
+
+<div class="cell hidden">
+<div class="sourceCode cell-code hidden" id="cb1" data-startfrom="10" data-source-offset="-0"><pre class="sourceCode js"><code class="sourceCode javascript" style="counter-reset: source-line 9;"><span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> {dashboard} <span class="im">from</span> <span class="st">"./dashboard_view.js"</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>D <span class="op">=</span> <span class="fu">FileAttachment</span>(<span class="st">"data/processed/dashboard_data.json"</span>)<span class="op">.</span><span class="fu">json</span>()</span></code></pre></div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-1-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-1-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="sourceCode cell-code hidden" id="cb2" data-startfrom="14" data-source-offset="0"><pre class="sourceCode js"><code class="sourceCode javascript" style="counter-reset: source-line 13;"><span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a><span class="fu">dashboard</span>(D)</span></code></pre></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-2" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+
+
+<footer class="site-footer">
+  <p>Contains information from Resale flat prices based on registration date from Jan-2017 onwards accessed on 22 December 2026 from data.gov.sg which is made available under the terms of the Singapore Open Data Licence version 1.0 <a href="https://data.gov.sg/open-data-licence">https://data.gov.sg/open-data-licence</a></p>
+  <p>Contains information from Master Plan 2025 Planning Area Boundary (No Sea) accessed on 23 December 2026 from data.gov.sg which is made available under the terms of the Singapore Open Data Licence version 1.0 <a href="https://data.gov.sg/open-data-licence">https://data.gov.sg/open-data-licence</a></p>
+  <p>By Aman Ahmed. An independent personal project, not affiliated with or endorsed by HDB, URA, CPF Board or the Singapore Government. Not financial advice. Fonts: Inter and Source Serif 4, SIL Open Font License 1.1.</p>
+</footer>
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6ImltcG9ydCB7ZGFzaGJvYXJkfSBmcm9tIFwiLi9kYXNoYm9hcmRfdmlldy5qc1wiXG5EID0gRmlsZUF0dGFjaG1lbnQoXCJkYXRhL3Byb2Nlc3NlZC9kYXNoYm9hcmRfZGF0YS5qc29uXCIpLmpzb24oKSAgIC8vIGJ1aWx0IGJ5IG1ha2VfZGFzaGJvYXJkX2RhdGEucHlcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMiIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6ImRhc2hib2FyZChEKVxuIn1dfQ==
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../..";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+
+
+
+
+</body></html>

@@ -1,0 +1,20 @@
+/* Shared by the landing page, dashboard and report. Every colour, font and size is a variable from design/tokens.json. */
+* { box-sizing: border-box; }
+html { font-size: 100%; -webkit-text-size-adjust: 100%; }
+body { margin: 0 auto; max-width: calc(var(--page-max) + 2 * var(--s3)); padding: 0 var(--s3); background: var(--background); color: var(--text); font-family: var(--body); font-size: var(--size-body); line-height: 1.5; font-feature-settings: "lnum"; }
+.hidden, .sourceCode { display: none; }
+a { color: inherit; text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+h1, h2 { font-family: var(--headline); font-weight: var(--w-strong); }
+.skip { position: absolute; left: -999px; } .skip:focus { left: var(--s2); top: var(--s1); background: var(--background); z-index: 1; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 var(--s3); padding: var(--s3) 0 0; color: var(--text-2); }
+.site-nav .brand { font-weight: var(--w-strong); text-decoration: none; } .site-nav .brand[aria-current] { visibility: hidden; }
+.site-nav span a { margin-left: var(--s3); } .site-nav a:hover, .site-nav a[aria-current] { color: var(--text); }
+.site-nav span a[aria-current] { font-weight: var(--w-strong); text-decoration: none; }
+.site-footer { border-top: 1px solid var(--rule); margin-top: var(--s5); padding: var(--s3) 0 var(--s5); font-size: var(--size-small); color: var(--text-2); }
+.site-footer p { max-width: 84ch; margin: 0 0 var(--s1); overflow-wrap: anywhere; }
+.swatch { display: inline-block; width: var(--bar); height: var(--bar); flex: none; }
+.swatch.fits-4, .part.fits { background: var(--fits); }
+.swatch.short, .part.short { background: var(--stripes); }
+.swatch.over, .part.over { background: var(--over); box-shadow: inset 0 0 0 1px var(--over-line); }
+@media screen and (max-width: 720px) { body { padding: 0 var(--s2); } .site-nav span a { margin: 0 var(--s2) 0 0; } }
